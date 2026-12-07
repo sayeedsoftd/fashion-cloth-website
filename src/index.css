@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #0a0a0e;
+  --color-surface: #13131a;
+  --color-card: #1c1c24;
+  --color-border-subtle: #272732;
+  --color-accent: #ff6200;
+  --color-accent-hover: #f97316;
+  --color-muted: #8a8f9d;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #0a0a0e;
+    color: #f8fafc;
+    scroll-behavior: smooth;
+  }
+
+  /* Custom sleek dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0a0e;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #272732;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a4a;
+  }
+}
+
+/* Dual-range price slider inputs */
+.range-slider-input {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+
+.range-slider-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #ff6200;
+  border: 2.5px solid #0a0a0e;
+  box-shadow: 0 0 0 1px #ff6200, 0 0 12px rgba(255, 98, 0, 0.45);
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.range-slider-input::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 2px #ff6200, 0 0 16px rgba(255, 98, 0, 0.7);
+}
+
+.range-slider-input::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.1);
+}
+
+.range-slider-input::-moz-range-thumb {
+  pointer-events: auto;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #ff6200;
+  border: 2.5px solid #0a0a0e;
+  box-shadow: 0 0 0 1px #ff6200, 0 0 12px rgba(255, 98, 0, 0.45);
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
